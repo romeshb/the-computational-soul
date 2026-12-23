@@ -1,5 +1,5 @@
 ---
-description: What this worldview looks like in ordinary life: less FOMO, clearer eyes for difficult people, and your grain of sand.
+description: "What this worldview looks like in ordinary life: less FOMO, clearer eyes for difficult people, and your grain of sand."
 ---
 
 # 10. Living the Philosophy on an Ordinary Tuesday — Your Grain of Sand
