@@ -1,6 +1,7 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
   title: The Computational Soul
+  description: An engineering-grade ontology mapping deep learning, Active Inference, and cyclical metaphysics — reincarnation as epochal weight migration, karma as backpropagation, and the singularity as zero loss.
   structure:
     - type: space
       key: the-computational-soul

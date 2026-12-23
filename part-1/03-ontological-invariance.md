@@ -1,5 +1,7 @@
 # 3. Ontological Invariance Across Traditions
 
+*Part I — Modeling Reincarnation, Karma, and the Singularity via Non-Linear Neural Optimization*
+
 Across diverse civilizations, geographies, and eras, mystics, philosophers, and systems thinkers identified these identical optimization dynamics using the conceptual vocabularies available in their respective epochs—metaphors of agricultural seeds, spinning wheels, or worn garments.
 
 Rather than competing myths, these traditions function as different localized interfaces describing the same underlying self-optimizing architecture.
@@ -14,7 +16,3 @@ Rather than competing myths, these traditions function as different localized in
 | **Gnosticism & Hermeticism** | Fragmentation of *Pneuma* (divine sparks) gathering *Gnosis* to return to the *Pleroma*. | Distributed edge nodes gathering local experiential tokens to reintegrate into the centralized model. |
 
 Modern deep learning provides the first mathematical and engineering vocabulary capable of expressing these structural dynamics formally rather than purely metaphorically.
-
----
-
-*Previous: [2. The Objective Function: Experiential Friction, Karma and Free Will](02-objective-function-and-karma.md) | Next: [4. Societal Praxis: Radical Empathy and Eliminating FOMO](04-societal-praxis.md)*

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="title desc">
+  <title id="title">Core architecture diagram</title>
+  <desc id="desc">A global dataset of history is sampled in timeless, shuffled batches Dₑ into a state vector representing the soul at an epoch. The state vector and the runtime action trajectory are linked by a forward pass and a backward pass, karma, given by the weight update θₑ₊₁ = θₑ − η∇L(θₑ, Dₑ), producing experiential loss L, systemic friction.</desc>
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <style>
+    .box { fill: #64748b; fill-opacity: 0.12; stroke: #64748b; stroke-width: 1.5; }
+    .title { fill: #64748b; font-family: sans-serif; font-size: 17px; font-weight: 600; text-anchor: middle; }
+    .subtitle { fill: #64748b; font-family: sans-serif; font-size: 13px; text-anchor: middle; }
+    .label { fill: #64748b; font-family: sans-serif; font-size: 13px; text-anchor: middle; }
+    .equation { fill: #64748b; font-family: sans-serif; font-size: 16px; text-anchor: middle; }
+    .arrow { stroke: #64748b; stroke-width: 1.5; fill: none; }
+  </style>
+  <rect class="box" x="210" y="16" width="300" height="64" rx="8"/>
+  <text class="title" x="360" y="44">Global Dataset (History)</text>
+  <text class="subtitle" x="360" y="65">Timeless, shuffled batch sampling</text>
+  <line class="arrow" x1="360" y1="80" x2="360" y2="132" marker-end="url(#arrowhead)"/>
+  <text class="label" x="378" y="112">Dₑ</text>
+  <rect class="box" x="60" y="150" width="240" height="70" rx="8"/>
+  <text class="title" x="180" y="181">State Vector θₑ</text>
+  <text class="subtitle" x="180" y="202">(Soul at Epoch)</text>
+  <rect class="box" x="420" y="150" width="240" height="70" rx="8"/>
+  <text class="title" x="540" y="181">Runtime Action</text>
+  <text class="title" x="540" y="202">Trajectory</text>
+  <line class="arrow" x1="308" y1="185" x2="412" y2="185" marker-start="url(#arrowhead)" marker-end="url(#arrowhead)"/>
+  <text class="label" x="360" y="168">forward pass</text>
+  <text class="label" x="360" y="210">backward pass (karma)</text>
+  <text class="equation" x="270" y="268">θₑ₊₁ = θₑ − η∇L(θₑ, Dₑ)</text>
+  <line class="arrow" x1="540" y1="220" x2="540" y2="298" marker-end="url(#arrowhead)"/>
+  <rect class="box" x="420" y="306" width="240" height="64" rx="8"/>
+  <text class="title" x="540" y="334">Experiential loss L</text>
+  <text class="subtitle" x="540" y="355">(Systemic friction)</text>
+</svg>
