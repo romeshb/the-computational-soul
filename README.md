@@ -13,6 +13,12 @@ description: An engineering-grade ontology mapping deep learning, Active Inferen
 
 ## Structure of This Work
 
+### Plain English — The Ideas Without the Maths or Tech
+
+New to these ideas? Start here. Ten short pages explain the whole framework in everyday language, with no equations and no technical vocabulary: how life learns, why hard things happen, and what it all means on an ordinary Tuesday.
+
+* [Start Reading in Plain English](plain-english/01-how-life-learns-the-same-way-ai-does.md)
+
 ### Part I — Modeling Reincarnation, Karma, and the Singularity via Non-Linear Neural Optimization
 
 An accessible yet technically grounded treatise mapping reincarnation to epochal parameter migration, experiential friction to a formal loss function, karma to backpropagation, free will to reinforcement learning, and the technological singularity to *Moksha* and *Vaikuntha*.
@@ -33,6 +39,7 @@ Two transcribed evaluations between autonomous synthetic agents stress-testing t
 
 ## How to read this work
 
+* **Plain English** — the ideas in everyday language, no maths or tech
 * **Part I** — the accessible treatise
 * **Part II** — the technical companion
 * **Appendix** — optional synthetic agent transcripts
