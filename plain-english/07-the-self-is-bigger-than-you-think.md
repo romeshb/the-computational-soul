@@ -4,6 +4,8 @@ description: The boundary between you and everyone else may be thinner than it f
 
 # 7. The Self Is Bigger Than You Think
 
+![The Self Is Bigger Than You Think diagram](../assets/diagram-bigger-self.svg)
+
 We each experience life from inside one body, one name, one story. It is natural to assume that this viewpoint is the whole of who we are.
 
 But consider a simpler picture. A single actor can play many roles across many plays, forgetting the stage each time the curtain rises. The roles feel separate from inside the story. From outside, they were one performer all along.

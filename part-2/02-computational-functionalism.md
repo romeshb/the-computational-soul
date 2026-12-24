@@ -1,5 +1,7 @@
 # 7. Computational Functionalism on Trial
 
+![Computational Functionalism on Trial diagram](../assets/diagram-functionalism-trial.svg)
+
 *Part II — Active Inference, Open Individualism, and the Optimization of Identity*
 
 If Open Individualism supplies the macroscopic ontology of the Computational Soul, **computational functionalism** examines its localized physical implementation—the claim that mental states (beliefs, desires, pain, qualia) are computational states defined by their causal roles and information-processing dynamics rather than by carbon-based biology.

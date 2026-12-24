@@ -1,5 +1,7 @@
 # 8. Active Inference and The Free Energy Principle
 
+![Active Inference and the Free Energy Principle diagram](../assets/diagram-active-inference-loop.svg)
+
 *Part II — Active Inference, Open Individualism, and the Optimization of Identity*
 
 Formulated by Karl Friston, the **Free Energy Principle (FEP)** establishes a physics-based imperative for all self-organizing biological and artificial systems: to maintain structural and functional integrity against the second law of thermodynamics, a system must continuously minimize its variational free energy. In cognitive systems, this physical imperative manifests as **Predictive Processing** and **Active Inference**.

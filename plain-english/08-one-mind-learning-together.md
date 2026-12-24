@@ -4,6 +4,8 @@ description: No one learns alone. Every insight one person gains can lower ignor
 
 # 8. One Mind Learning Together
 
+![One Mind Learning Together diagram](../assets/diagram-one-mind-network.svg)
+
 It is easy to feel tiny, wondering whether anything one person learns or builds really matters.
 
 Yet human progress never stays locked inside a single skull. Throughout history, philosophers, scientists, teachers, and artists have acted like global broadcasters for the rest of the human network. When someone uncovers a clearer truth—whether it is washing hands before surgery, inventing writing, composing a piece of music that helps people grieve, or articulating an idea that reduces cruelty—they do not just refine their own understanding. They lower the baseline of ignorance and unnecessary suffering for millions of future lifetimes at once.

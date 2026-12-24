@@ -4,6 +4,8 @@ description: How Hinduism, Buddhism, Kabbalah, Sufism, and Gnosticism each descr
 
 # 2. Ancient Wisdom in a Modern Vocabulary
 
+![Ancient Wisdom, Modern Vocabulary diagram](../assets/diagram-ancient-wisdom.svg)
+
 This idea is not actually new—only the tech vocabulary is. Thousands of years before computers existed, thinkers and mystics across the globe noticed this exact same learning loop and described it using the metaphors of their time:
 
 * Hinduism called the cycle of practice rounds Samsara (rebirth) and the law of learning from cause and effect Karma. Just as saved progress can be loaded onto fresh hardware, the soul moves from one physical body to the next carrying what it has learned.

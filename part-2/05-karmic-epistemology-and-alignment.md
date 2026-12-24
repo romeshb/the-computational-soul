@@ -1,5 +1,7 @@
 # 10. Karmic Epistemology, AI Alignment and Conclusions
 
+![Karmic Epistemology and AI Alignment diagram](../assets/diagram-karmic-alignment.svg)
+
 *Part II — Active Inference, Open Individualism, and the Optimization of Identity*
 
 Mapping the mathematics of Active Inference and high-dimensional neural optimization onto Eastern Indian epistemology reveals a precise structural homology—not merely a poetic metaphor, but a convergence between millennia of introspective phenomenology and modern computational cognitive science.

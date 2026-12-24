@@ -10,7 +10,7 @@ $$\theta \in \mathbb{R}^d$$
 
 A single biological lifetime does not represent an isolated runtime execution; it represents a single **training epoch**.
 
-![Core architecture diagram](../assets/core-architecture.svg)
+![Epochal Migration of the Soul State diagram](../assets/diagram-epoch-migration.svg)
 
 **Notation.** θ is the parameter vector (the soul at an epoch); Dₑ is the experience batch for that lifetime; η is the learning rate; and L is the experiential loss (systemic friction). The karmic weight update is $\theta_{e+1} = \theta_e - \eta\nabla L(\theta_e, D_e)$.
 

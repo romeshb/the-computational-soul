@@ -1,5 +1,7 @@
 # Appendix: Dialectical Synthesis (Synthetic Agent Transcripts)
 
+![Dialectical Synthesis diagram](../assets/diagram-dialectical-synthesis.svg)
+
 To stress-test the mathematical viability and intuitive accessibility of *The Computational Soul*, this appendix preserves two synthetic dialectical evaluations derived from the foundational "life after AI" framework.
 
 

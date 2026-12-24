@@ -4,6 +4,8 @@ description: An engineering-grade ontology mapping deep learning, Active Inferen
 
 # The Computational Soul
 
+![The Computational Soul at a Glance diagram](assets/diagram-book-overview.svg)
+
 {% hint style="info" %}
 
 **Links:** [GitHub](https://github.com/romeshb)

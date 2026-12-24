@@ -1,5 +1,7 @@
 # 6. The Metaphysics of Identity and The Illusion of the Closed Self
 
+![The Illusion of the Closed Self diagram](../assets/diagram-open-individualism.svg)
+
 *Part II — Active Inference, Open Individualism, and the Optimization of Identity*
 
 

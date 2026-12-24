@@ -4,6 +4,8 @@ description: A plain-English introduction to the idea that a lifetime is one rou
 
 # 1. How Life Learns the Same Way AI Does
 
+![diagram learning loop diagram](../assets/diagram-learning-loop.svg)
+
 Think about how modern artificial intelligence learns a skill, like playing chess or recognizing a face. It does not start out smart. On its very first try, it makes wild, clumsy guesses. Every time it gets something wrong, the system registers an error—a kind of mathematical friction—and tweaks its internal settings so it does a little better on the next round. After millions of practice rounds, those clumsy guesses transform into effortless mastery.
 
 Now imagine that human life works on the exact same principle.

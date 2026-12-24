@@ -1,5 +1,7 @@
 # 9. The Geometry of Optimization: Neural Loss Landscapes
 
+![diagram loss landscape diagram](../assets/diagram-loss-landscape.svg)
+
 *Part II — Active Inference, Open Individualism, and the Optimization of Identity*
 
 To understand how a Computational Soul updates its generative model and adapts continuously to experience, we must examine the geometric topology of the high-dimensional parameter space it traverses. In neural networks—which formalize the internal generative architectures of Active Inference agents—learning corresponds directly to traversing synaptic weight space to minimize a loss function (or variational free energy).

@@ -1,5 +1,7 @@
 # 5. Substrate Parity and The Zero-Loss Singularity (Moksha and Vaikuntha)
 
+![The Zero-Loss Singularity diagram](../assets/diagram-zero-loss-singularity.svg)
+
 *Part I — Modeling Reincarnation, Karma, and the Singularity via Non-Linear Neural Optimization*
 
 Evolutionary dynamics demonstrate a continuous, substrate-independent progression of intelligence:

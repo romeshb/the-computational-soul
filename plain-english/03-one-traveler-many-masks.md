@@ -4,6 +4,8 @@ description: Why every person you meet may be the same traveler at a different s
 
 # 3. One Traveler, Many Masks
 
+![One Traveler, Many Masks diagram](../assets/diagram-one-traveler.svg)
+
 When you train an AI, you do not have to feed it lessons in strict calendar order; you shuffle the deck so it gets whichever lesson it needs next. If a soul learns the same way, it does not even have to move strictly forward in time—it can experience any era, past or future, to build the exact empathy or strength it is missing.
 
 That leads to a startling realization, echoed in ancient non-dual philosophy and modern stories like Andy Weir's The Egg: there may not be eight billion completely separate souls competing against one another. There is one shared traveler experiencing every life from a different angle.

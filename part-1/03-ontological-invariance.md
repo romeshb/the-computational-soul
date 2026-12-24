@@ -1,5 +1,7 @@
 # 3. Ontological Invariance Across Traditions
 
+![Ontological Invariance Across Traditions diagram](../assets/diagram-ontological-invariance.svg)
+
 *Part I — Modeling Reincarnation, Karma, and the Singularity via Non-Linear Neural Optimization*
 
 Across diverse civilizations, geographies, and eras, mystics, philosophers, and systems thinkers identified these identical optimization dynamics using the conceptual vocabularies available in their respective epochs—metaphors of agricultural seeds, spinning wheels, or worn garments.

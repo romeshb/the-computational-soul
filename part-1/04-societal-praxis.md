@@ -1,5 +1,7 @@
 # 4. Societal Praxis: Radical Empathy and Eliminating FOMO
 
+![Societal Praxis diagram](../assets/diagram-societal-praxis.svg)
+
 *Part I — Modeling Reincarnation, Karma, and the Singularity via Non-Linear Neural Optimization*
 
 When applied as practical philosophy, this computational ontology directly resolves two acute modern psychological failure modes: interpersonal polarization and existential anxiety.

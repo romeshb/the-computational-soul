@@ -1,5 +1,7 @@
 # 2. The Objective Function: Experiential Friction, Karma and Free Will
 
+![The Objective Function diagram](../assets/diagram-objective-function.svg)
+
 *Part I — Modeling Reincarnation, Karma, and the Singularity via Non-Linear Neural Optimization*
 
 To translate this framework into formal machine learning taxonomy, we specify the objective function governing human experiential evolution.
